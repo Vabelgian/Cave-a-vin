@@ -1473,5 +1473,77 @@
       "temperature": "10-12°",
       "accords": "Poissons, volaille, viandes blanches, fromages à pâte molle, gougères"
     }
+  },
+  {
+    "nom": "Crissante Alessandria – Barbera d'Alba 2024",
+    "millesime": 2024,
+    "couleur": "rouge",
+    "stock": 1,
+    "statut": "cave",
+    "region": "Piémont",
+    "pays": "Italie",
+    "cepage": "Barbera",
+    "profil": "Crissante Alessandria travaille à La Morra, au cœur du territoire du Barolo. Cette Barbera provient du secteur de Bricco San Biagio. Le domaine privilégie ici le fruit et la fraîcheur, sans bois.",
+    "degustation": {
+      "couleur": "Rubis intense",
+      "nez": "Bouquet intense de fruits rouges",
+      "bouche": "Séche, intense et structurée avec une acidité vive. Finale longue et persistante."
+    },
+    "technique": {
+      "vinification": "Fermentation pendant 10/12 jours dans des cuves en acier en contact de la peaux, pompage deux fois par jour pendant cette période. ensuite mis en conteneur en acier a 20°.  Mise en bouteille en avril, mai de l'année suivante la récolte",
+      "classification": "Barbera DOCG",
+      "garde": "2027-2030",
+      "carafage": "Aucun",
+      "temperature": "16°-18°",
+      "accords": "Tagliolini aux champignons ou pâtes au ragù de bœuf."
+    }
+  },
+  {
+    "nom": "Oremus – Mandolás Furmint 2023",
+    "millesime": 2023,
+    "couleur": "blanc",
+    "stock": 1,
+    "statut": "cave",
+    "region": "Tokaj",
+    "pays": "Autre",
+    "cepage": "Furmint",
+    "profil": "C'est le domaine de Vega Sicilia à Tokaj (Hongrie), connu pour ses liquoreux. Mandolás est un blanc sec, produit depuis 2000, issu d'une parcelle plantée uniquement de Furmint.",
+    "degustation": {
+      "couleur": "A compléter",
+      "nez": "Fruit minéral, citron vert et pomme verte, notes florales",
+      "bouche": "Une acidité élevée, de la matière, des fruits mûrs et une dimension minérale."
+    },
+    "technique": {
+      "vinification": "Lorsque les raisins atteignent une maturité et un équilibre parfaits, les grappes sont cueillies à la main et sélectionnées sur les vignes. Suite à un pressage doux, la fermentation alcoolique a lieu dans 85% de cuves en acier inoxydable et 15% en fûts de chêne neufs hongrois.  Pendant la période de vieillissement, 70% du vin repose en fûts de chêne hongrois pendant les trois premiers mois, avec des lies hebdomadaires remuant ou de la battonage, suivis de trois mois de maturation pacifique. Les 30% restants du vin sont vieillis en acier inoxydable.",
+      "classification": "A compléter",
+      "garde": "2026-2030",
+      "carafage": "Evolution dans le verre",
+      "temperature": "11-12°",
+      "accords": "St jacques, Vollaille, Bar, Risotto"
+    }
+  },
+  {
+    "nom": "Envínate – Benje Tinto 2024",
+    "millesime": 2024,
+    "couleur": "rouge",
+    "stock": 1,
+    "statut": "cave",
+    "region": "Iles Canaries",
+    "pays": "Espagne",
+    "cepage": "Listan Prieto, Tintilla",
+    "profil": "Envínate travaille sur des terroirs très particuliers des Canaries. Pour Benje, on parle de vieilles vignes situées autour de 1 000 mètres d'altitude, sur des sols volcaniques.\n\nLe millésime 2024 a notamment obtenu 95 points chez Robert Parker.",
+    "degustation": {
+      "couleur": "A complèter",
+      "nez": "Basalte mouillé, pétales de rose, poivre noir",
+      "bouche": "Des tanins fins, une belle fraîcheur et des notes fumées et minérales."
+    },
+    "technique": {
+      "vinification": "Blend dominé par le Listan Prieto avec un peu de Listan Blanco. Fermenté sur levure indigénes et dans l'acier et le béton dans de vieilles barriques avec extraction douce",
+      "classification": "D.O Ycoden-Daude-Isora",
+      "garde": "2027-2030",
+      "carafage": "1h",
+      "temperature": "16-18°",
+      "accords": "Canard, Gibier, boeuf et caille, poulpe"
+    }
   }
 ]
