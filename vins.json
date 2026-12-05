@@ -1452,7 +1452,7 @@
   {
     "nom": "Domaine Manuel Olivier Bourgogne Dijon Chardonnay 2023",
     "millesime": 2023,
-    "photo": "images/",
+    "photo": "images/Bourgognedijon.png",
     "couleur": "blanc",
     "stock": 6,
     "statut": "cave",
@@ -1477,6 +1477,7 @@
   {
     "nom": "Crissante Alessandria – Barbera d'Alba 2024",
     "millesime": 2024,
+    "photo": "images/Crissantebarbera.jpg",
     "couleur": "rouge",
     "stock": 1,
     "statut": "cave",
@@ -1501,6 +1502,7 @@
   {
     "nom": "Oremus – Mandolás Furmint 2023",
     "millesime": 2023,
+    "photo": "images/Oremus.jpg",
     "couleur": "blanc",
     "stock": 1,
     "statut": "cave",
@@ -1525,6 +1527,7 @@
   {
     "nom": "Envínate – Benje Tinto 2024",
     "millesime": 2024,
+    "photo": "images/Benje.jpg",
     "couleur": "rouge",
     "stock": 1,
     "statut": "cave",
