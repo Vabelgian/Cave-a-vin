@@ -127,12 +127,12 @@
 },
  {
   "statut": "planification",
-  "annee_affichage": 2027,
+  "annee_affichage": 2026,
   "titre": "Piero Busso - Langhe Nebbiolo 2024",
   "couleur": "rouge",
   "lieu_achat": "Peak Wines",
   "fenetre": "2027-2030",
-  "commentaire": "Attendre au moins 2027, plus accessible qu'un barolo",
+  "commentaire": "Ouveture prévue Noel 2026",
   "tags": [
     "Nebbiolo",
     "Automne",
@@ -320,20 +320,6 @@
   {
   "statut": "planification",
   "annee_affichage": 2027,
-  "titre": "Massimo Firelli Susumaniello « Prestige » 2022",
-  "couleur": "rouge",
-  "lieu_achat": "Bourse",
-  "fenetre": "2027",
-  "commentaire": "A boire absolument 2027 avant sa fin. idéalement avec plat italien.",
-  "tags": [
-    "Pouilles",
-    "Pâtes",
-    "Puissant"
-  ]
-},
-  {
-  "statut": "planification",
-  "annee_affichage": 2027,
   "titre": "Verónica Ortega Quite 2024",
   "couleur": "rouge",
   "fenetre": "2027-2028",
@@ -362,6 +348,24 @@
     "Aromatique",
     "Enveloppant",
     "Truffes"
+  ]
+},
+  {
+  "statut": "degust",
+  "annee_degustation": 2026,
+  "titre": "Domaine de la Robinière - Raimbault \"Bel-air\" Vouvray 2023",
+  "couleur": "blanc",
+  "lieu_achat": "Salon",
+  "commentaire": "2éme bouteille de ce lot de 6. En été, je l'avais trouvé un peu simple mais en notant qu'il fallait réessayer dans des températures plus clémentes et avec un plat. Juste faite ici, avec des shiitakés. \n\nLe coté minéral salin du vin ressort vraiment bien. il est toujours frais et facile a boire mais le plat lui apporte une certaine profondeur.",
+  "tags": [
+    "Macon"
+  ],
+  "date_ouverture": "1 décembre",
+  "note_degustation": "Le nez de pommes et de chair blanche est toujours présent. J'ai senti plus de profondeur et de texture dans le vin. Le coté silex ressort enfin. Globalement plus satisfait qu'en mai dernier.",
+  "tags_ouverture": [
+    "Frais",
+    "Chair blanche",
+    "Silex"
   ]
 }
 ]
