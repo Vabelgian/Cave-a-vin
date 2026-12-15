@@ -367,5 +367,25 @@
     "Chair blanche",
     "Silex"
   ]
+},
+  {
+  "statut": "degust",
+  "annee_degustation": 2026,
+  "titre": "Nativ – Eremo San Quirico 2019",
+  "couleur": "rouge",
+  "lieu_achat": "Vivino",
+  "commentaire": "Bu lors d'une soirée père-fils en association avec un pavé de biche. Vin structuré, qui bénéficie nettement de l'aération. Une belle association avec le gibier.",
+  "tags": [
+    "Aglianico",
+    "Vieilles vignes",
+    "Campanie"
+  ],
+  "date_ouverture": "11 décembre",
+  "note_degustation": "Conditions\n- Aération : 2 heures en carafe.\n- Première dégustation : après 45 minutes.\n- Accord : pavé de biche, jus réduit au vin et aux airelles.\nNez\n\nD'abord timide, le bouquet s'ouvre progressivement et gagne en expression. Dominante de fruits noirs.\n\nBouche\n\nTanins accrocheurs à la première approche. La texture devient progressivement plus enveloppante et douce avec l'aération.\n\nAccord mets-vin\n\nTrès agréable avec le pavé de biche et son jus réduit aux airelles. Le vin accompagne le plat sans le dominer.\n\nA réessayer à l'automne prochain pour voir son évolution ou avant le plat adéquat.",
+  "tags_ouverture": [
+    "Evolutif",
+    "Structuré",
+    "Puissant"
+  ]
 }
 ]
