@@ -291,20 +291,6 @@
 },
   {
   "statut": "planification",
-  "annee_affichage": 2026,
-  "titre": "Nativ Eremo San Quirico 2019",
-  "couleur": "rouge",
-  "lieu_achat": "Vivino",
-  "fenetre": "2028-2030",
-  "commentaire": "Ouverture prévue en décembre 2026 avec du gibier.",
-  "tags": [
-    "Taurasi",
-    "Gibier",
-    "Automne"
-  ]
-},
-  {
-  "statut": "planification",
   "annee_affichage": 2027,
   "titre": "Au bon climat Chardonnay Bien Nacido Vineyard 2021",
   "couleur": "blanc",
@@ -386,6 +372,88 @@
     "Evolutif",
     "Structuré",
     "Puissant"
+  ]
+},
+  {
+  "statut": "planification",
+  "annee_affichage": 2028,
+  "titre": "Salvatore M Barbaresco 2021",
+  "couleur": "rouge",
+  "lieu_achat": "Bourse du vin",
+  "fenetre": "2030-2040",
+  "commentaire": "2éme bouteille à ouvrir fin 2027 ou début 2028 pour voir l'évolution par rapport a la 1ére bouteille ouverte en 12/2025. Il fallait du temps.",
+  "tags": [
+    "Nebbiolo",
+    "Patience"
+  ]
+},
+  {
+  "statut": "planification",
+  "annee_affichage": 2027,
+  "titre": "Domaine du Colombier Chablis 1er Cru \"Fourchaume\" 2022",
+  "couleur": "blanc",
+  "lieu_achat": "Vivino",
+  "fenetre": "2027-2030",
+  "commentaire": "Pour les 70 ans de papa si les températures ne sont pas trop élevées.",
+  "tags": [
+    "Bourgogne",
+    "Chablis",
+    "Gastronomie"
+  ]
+},
+  {
+  "statut": "planification",
+  "annee_affichage": 2027,
+  "titre": "Occhipinti Il Frappato 2024",
+  "couleur": "rouge",
+  "lieu_achat": "Peak Wines",
+  "fenetre": "2027-2028",
+  "commentaire": "Charcuterie fine, pâtes à la tomate et basilic, poulet rôti aux herbes, pizza margherita, poisson gras type thon mi-cuit ou saumon grillé. Sa fraîcheur adore aussi la cuisine légèrement épicée — tajine léger, mezze. Servir rafraîchi (14-15 °C). A boire sur son fruit. Maintenant → 2027-2028 grand max. Le Frappato ne gagne rien à attendre, il perd son côté floral.",
+  "tags": [
+    "Sicile",
+    "Volcan",
+    "Printemps"
+  ]
+},
+  {
+  "statut": "planification",
+  "annee_affichage": 2027,
+  "titre": "Vitícola Mentridana El Mentridano Blanco 2023",
+  "couleur": "blanc",
+  "lieu_achat": "Peak Wines",
+  "fenetre": "2027-2029",
+  "commentaire": "Un blanc minéral texturé, issu d’anciennes plantations mixtes de Gredos, dominé par l’Albillo Real et d’autres variétés locales. C’est savoureux, salé et gastronomique. A tenter pour repas sérieux avec poissons grillés, volaille, gambas, légumes rôtis, risotto aux champignons.",
+  "tags": [
+    "Mentrida",
+    "Gastronomie",
+    "Espagne"
+  ]
+},
+  {
+  "statut": "planification",
+  "annee_affichage": 2028,
+  "titre": "Envínate – Benje Tinto 2024",
+  "couleur": "rouge",
+  "lieu_achat": "Peak Wines",
+  "fenetre": "2028-2030",
+  "commentaire": "Vin pour repas sérieux (Canard, Gibier, boeuf et caille, poulpe). Peu autant se boire en 2027 qu'en 2028.",
+  "tags": [
+    "Tenerife",
+    "Gastronomie"
+  ]
+},
+  {
+  "statut": "planification",
+  "annee_affichage": 2028,
+  "titre": "Oremus – Mandolás Furmint 2023",
+  "couleur": "blanc",
+  "lieu_achat": "Peak Wines",
+  "fenetre": "2027-2029",
+  "commentaire": "A associer a un plat délicat (St jacques, Vollaille, Bar) voir un risotto. A boire lors d'un très bon repas ou belle occasion.",
+  "tags": [
+    "Hongrie",
+    "Gastronomie",
+    "Belle table"
   ]
 }
 ]
