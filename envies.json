@@ -1,0 +1,28 @@
+{
+  "envies": [
+    {
+      "type": "bouteille",
+      "titre": "Un Meursault",
+      "lieu": "Bourgogne, France",
+      "note": "Chercher les bonnes occassions",
+      "priorite": 1,
+      "statut": "a-essayer"
+    },
+    {
+      "type": "producteur",
+      "titre": "Lalù",
+      "lieu": "Piémont, Italie",
+      "note": "38€ sur peak wines pour leur langhe Nebbiolo",
+      "priorite": 3,
+      "statut": "a-essayer"
+    },
+    {
+      "type": "bouteille",
+      "titre": "Un Barbaresco de la Spinetta",
+      "lieu": "Piémont, Italie",
+      "note": "Chercher les bonnes occassions",
+      "priorite": 2,
+      "statut": "a-essayer"
+    }
+  ]
+}

@@ -270,6 +270,12 @@
       font-weight: 300;
     }
 
+    /* ── Vignette large (grille) ── */
+    .card-small.card-wide {
+      grid-column: 1 / -1;
+      min-height: 118px;
+    }
+
     /* ── Bottom nav ── */
     .bottom-nav {
       position: fixed;
@@ -512,6 +518,16 @@
       <div class="card-icon">🔬</div>
       <h3>Décryptage</h3>
       <p>Histoire & œnologie</p>
+    </div>
+  </a>
+
+  <a href="envies-de-cave.html" class="card-small card-wide">
+    <div class="card-bg" style="background-image: radial-gradient(ellipse 60% 120% at 90% 0%, rgba(201,168,76,0.28) 0%, transparent 60%), linear-gradient(135deg, #5c1a27 0%, #1d0d12 100%);"></div>
+    <div class="card-overlay"></div>
+    <div class="card-body">
+      <div class="card-icon">✨</div>
+      <h3>Envies de cave</h3>
+      <p>Bouteilles, appellations & producteurs à découvrir</p>
     </div>
   </a>
 </div>
