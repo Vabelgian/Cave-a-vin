@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fenêtres de dégustation — Vinea</title>
+  <script>
+    try { if (localStorage.getItem('vinea-theme') === 'light') document.documentElement.setAttribute('data-theme','light'); } catch(e) {}
+  </script>
   <link rel="manifest" href="manifest.json">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,6 +39,43 @@
       --rose-pill:        rgba(218,104,135,0.15);
       --rose-pill-border: rgba(218,104,135,0.35);
       --rose-pill-text:   #e486a0;
+      --nav-bg:    rgba(14,9,5,0.92);
+      --nav-bg-b:  rgba(14,9,5,0.94);
+      --tint:      rgba(255,255,255,0.03);
+      --tint-2:    rgba(255,255,255,0.04);
+      --code:      #8fce7e;
+      color-scheme: dark;
+    }
+
+    /* ── THÈME CLAIR (interrupteur) ── */
+    :root[data-theme="light"] {
+      --bg:        #faf6ef;
+      --surface:   #ffffff;
+      --surface2:  #f3ece0;
+      --border:    rgba(60,40,20,0.15);
+      --border-gold: rgba(138,106,28,0.45);
+      --text:      #1f160d;
+      --muted:     #54442f;
+      --dim:       #75654f;
+      --gold:      #8a6a1c;
+      --gold-light:#8a6a1c;
+      --gold-dim:  rgba(138,106,28,0.12);
+      --gold-soft: rgba(138,106,28,0.07);
+      --rouge-pill:       rgba(180,60,60,0.10);
+      --rouge-pill-border:rgba(180,60,60,0.40);
+      --rouge-pill-text:  #a02c2c;
+      --blanc-pill:       rgba(138,106,28,0.12);
+      --blanc-pill-border:rgba(138,106,28,0.45);
+      --blanc-pill-text:  #7a5c10;
+      --rose-pill:        rgba(200,70,110,0.10);
+      --rose-pill-border: rgba(200,70,110,0.40);
+      --rose-pill-text:   #b03a63;
+      --nav-bg:    rgba(250,246,239,0.94);
+      --nav-bg-b:  rgba(250,246,239,0.96);
+      --tint:      rgba(60,40,20,0.035);
+      --tint-2:    rgba(60,40,20,0.04);
+      --code:      #2f6b22;
+      color-scheme: light;
     }
 
     body {
@@ -48,7 +88,7 @@
     /* ── TOP NAV ── */
     .top-nav {
       position: sticky; top: 0; z-index: 100;
-      background: rgba(14,9,5,0.92); backdrop-filter: blur(20px);
+      background: var(--nav-bg); backdrop-filter: blur(20px);
       border-bottom: 1px solid var(--border);
       padding: 0 2.5rem;
       display: flex; align-items: center; justify-content: space-between;
@@ -66,11 +106,34 @@
     }
     .nav-links a:hover, .nav-links a.active { color: var(--gold); }
     @media (max-width: 768px) { .nav-links { display: none; } }
+    .nav-right { display: flex; align-items: center; gap: 2rem; }
+
+    /* ── INTERRUPTEUR CLAIR / SOMBRE ── */
+    .theme-switch {
+      position: relative; width: 52px; height: 28px; flex-shrink: 0;
+      border-radius: 999px; border: 1px solid var(--border-gold);
+      background: var(--gold-dim); cursor: pointer; padding: 0;
+      transition: background 0.25s, border-color 0.25s;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .theme-switch:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+    .theme-switch .ts-thumb {
+      position: absolute; top: 2px; left: 2px; width: 22px; height: 22px;
+      border-radius: 50%; background: var(--gold); color: var(--bg);
+      display: flex; align-items: center; justify-content: center;
+      transition: transform 0.25s cubic-bezier(.4,0,.2,1);
+    }
+    .theme-switch[aria-checked="true"] .ts-thumb { transform: translateX(24px); }
+    .theme-switch svg { width: 13px; height: 13px; position: absolute; transition: opacity 0.2s; }
+    .theme-switch .ico-moon { opacity: 1; }
+    .theme-switch .ico-sun  { opacity: 0; }
+    .theme-switch[aria-checked="true"] .ico-moon { opacity: 0; }
+    .theme-switch[aria-checked="true"] .ico-sun  { opacity: 1; }
 
     /* ── BOTTOM NAV ── */
     .bottom-nav {
       position: fixed; bottom: 0; left: 0; right: 0; z-index: 200;
-      background: rgba(14,9,5,0.94); backdrop-filter: blur(20px);
+      background: var(--nav-bg-b); backdrop-filter: blur(20px);
       border-top: 1px solid var(--border);
       display: flex; justify-content: space-around;
       padding: 10px 0 calc(10px + env(safe-area-inset-bottom));
@@ -226,13 +289,13 @@
     .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 10px; }
     .tag {
       font-size: 0.7rem; padding: 3px 9px; border-radius: 999px;
-      background: rgba(255,255,255,0.03); border: 1px solid var(--border);
+      background: var(--tint); border: 1px solid var(--border);
       color: var(--muted); letter-spacing: 0.02em;
     }
 
     /* Accordion ouvertures */
     .openings-toggle {
-      width: 100%; background: rgba(255,255,255,0.02); border: none;
+      width: 100%; background: var(--tint); border: none;
       border-top: 1px solid var(--border); padding: 10px 1.4rem;
       display: flex; align-items: center; justify-content: space-between;
       cursor: pointer; color: var(--dim); font-family: var(--sans);
@@ -303,7 +366,7 @@
       text-transform: uppercase; color: var(--muted);
     }
     .form-input, .form-select, .form-textarea {
-      background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+      background: var(--tint-2); border: 1px solid var(--border);
       color: var(--text); font-family: var(--sans); font-size: 0.88rem; font-weight: 300;
       padding: 10px 13px; transition: border-color 0.2s, background 0.2s;
       outline: none; width: 100%; border-radius: 0;
@@ -346,7 +409,7 @@
     .json-result-box {
       background: var(--bg); border: 1px solid var(--border-gold);
       padding: 1rem; font-family: 'Courier New', monospace; font-size: 0.76rem;
-      color: #8fce7e; line-height: 1.7; white-space: pre; overflow-x: auto;
+      color: var(--code); line-height: 1.7; white-space: pre; overflow-x: auto;
       max-height: 240px; overflow-y: auto;
     }
     .json-actions { display: flex; gap: 10px; margin-top: 10px; }
@@ -396,12 +459,21 @@
 <!-- TOP NAV -->
 <nav class="top-nav">
   <a href="index.html" class="nav-logo">Vinea</a>
-  <ul class="nav-links">
-    <li><a href="index.html">Accueil</a></li>
-    <li><a href="Ma-Cave.html">Ma Cave</a></li>
-    <li><a href="Fenetrededegustation.html" class="active">Dégustations</a></li>
-    <li><a href="millesimes.html">Millésimes</a></li>
-  </ul>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="Ma-Cave.html">Ma Cave</a></li>
+      <li><a href="Fenetrededegustation.html" class="active">Dégustations</a></li>
+      <li><a href="millesimes.html">Millésimes</a></li>
+    </ul>
+    <button class="theme-switch" id="theme-switch" role="switch" aria-checked="false"
+            aria-label="Fond clair" title="Fond clair / fond sombre" onclick="toggleTheme()">
+      <span class="ts-thumb">
+        <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </span>
+    </button>
+  </div>
 </nav>
 
 <!-- FILTERS BAR -->
@@ -623,6 +695,20 @@
 </nav>
 
 <script>
+function syncThemeSwitch() {
+  var light = document.documentElement.getAttribute('data-theme') === 'light';
+  var sw = document.getElementById('theme-switch');
+  if (sw) sw.setAttribute('aria-checked', light ? 'true' : 'false');
+}
+function toggleTheme() {
+  var light = document.documentElement.getAttribute('data-theme') === 'light';
+  if (light) document.documentElement.removeAttribute('data-theme');
+  else document.documentElement.setAttribute('data-theme', 'light');
+  try { localStorage.setItem('vinea-theme', light ? 'dark' : 'light'); } catch(e) {}
+  syncThemeSwitch();
+}
+syncThemeSwitch();
+
 var SVG_CLOCK   = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>';
 var SVG_CAL     = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>';
 var SVG_CHEVRON = '<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>';
