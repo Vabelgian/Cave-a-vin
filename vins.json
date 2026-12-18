@@ -772,19 +772,19 @@
     "region": "Piémont",
     "pays": "Italie",
     "cepage": "Nebbiolo",
-    "profil": "Piero Busso est un producteur d'élite à Barbaresco. Le Langhe Nebbiolo, c’est la porte d'entrée vers les grands vins du Piémont.",
+    "profil": "Piero Busso est un producteur d'élite à Barbaresco, plus précisement à Neive. Ce Langhe Nebbiolo a été produit avec des raisins de vignes plus jeunes, cultivées sur des sols plus gras. Les vignes se situent à 180-200 mètres d'altitude et on une exposition sud-ouest. Le vin est harmonieux et équilibré, avec une composante alcoolique et des tanins équilibrés.",
     "degustation": {
       "couleur": "Rouge translucide",
       "nez": "Petits fruits rouges, la rose fanée, le goudron fin et l'épice.",
       "bouche": "C’est une explosion de caractère. Contraste fou entre la délicatesse des arômes (rose fanée, petits fruits rouges) et la fermeté des tanins en fin de bouche qui tapissent le palais (le côté \"goudron\" et épicé noble du Nebbiolo)."
     },
     "technique": {
-      "vinification": "a compléter",
+      "vinification": "Fermentation et macération dans des cuves en acier trempé à température controlée de 28°-30°, vieillissement en grands fûts de chêne avant affinage en bouteille",
       "classification": "Langhe Nebbiolo DOC",
       "garde": "3-5 ans",
       "carafage": "1h minimum",
       "temperature": "16°",
-      "accords": "Une viande rouge grillée, un magret de canard, ou un plat de pâtes aux champignons/truffeUne viande rouge grillée, un magret de canard, ou un plat de pâtes aux champignons/truffe"
+      "accords": "Une viande rouge grillée, un magret de canard, ou un plat de pâtes aux champignons/truffe"
     }
   },
   {
@@ -808,7 +808,7 @@
       "classification": "D.O. Rías Baixas",
       "garde": "3-5 ans",
       "carafage": "Non, laisser respirer 5 minutes",
-      "temperature": "10",
+      "temperature": "10°",
       "accords": "Des fruits de mer, des huîtres, ou un poisson blanc simplement grillé avec un filet de citron."
     }
   },
