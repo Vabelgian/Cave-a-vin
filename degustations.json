@@ -442,5 +442,45 @@
     "Gastronomie",
     "Belle table"
   ]
+},
+  {
+  "statut": "degust",
+  "annee_degustation": 2026,
+  "titre": "Domaine Wach – Cœur de Glace 2020",
+  "couleur": "blanc",
+  "lieu_achat": "Salon",
+  "commentaire": "Repas de Noël. Terrine en croûte maison de volailles et foie gras, accompagnée d'un chutney de poires et cranberries. Un vin particulièrement agréable, intense et harmonieux. Une dégustation qui invite à prendre son temps. Véritable vin de méditation. La deuxiéme bouteille peut être ouverte vers 2030-2032.",
+  "tags": [
+    "Noel",
+    "vin rare",
+    "Alsace"
+  ],
+  "date_ouverture": "24 décembre 2026",
+  "note_degustation": "Nez\n\nExplosion aromatique, dominée par les fruits exotiques. Nez particulièrement expressif.\n\nBouche\n\nSucrosité marquée et douceur généreuse. Ensemble harmonieux, sans lourdeur ni sensation d'alcool envahissante.\n\nÉvolution\n\nÉvolution remarquable dans le verre. Après quelques minutes, les arômes gagnent considérablement en intensité et en présence.\n\nAccord\n\nTrès bel accord avec la terrine en croûte, le foie gras et le chutney fruité. La richesse du vin accompagne celle du plat tandis que le chutney apporte du contraste.",
+  "tags_ouverture": [
+    "Evolutif",
+    "Dégustation",
+    "Richesse Aromatique"
+  ]
+},
+  {
+  "statut": "degust",
+  "annee_degustation": 2026,
+  "titre": "Piero Busso – Langhe Nebbiolo 2024",
+  "couleur": "rouge",
+  "lieu_achat": "Peak Wines",
+  "commentaire": "Repas de Noël, accompagné d'une dinde avec farce fine au champagne, garnitures festives (pommes, airelles, chicons et champignons) et purée moelleuse au céleri. La bouteille a été ouverte 1h avant dégustation. Un Nebbiolo accessible, frais et vivant, dont la qualité de construction est particulièrement appréciable. Un vin qui mérite qu'on prenne le temps de le déguster pour en saisir toute la subtilité.",
+  "tags": [
+    "Repas de fête",
+    "Piémont",
+    "Rare"
+  ],
+  "date_ouverture": "25 décembre 2026",
+  "note_degustation": "Nez\n\nExpression fruitée et fraîche. Le vin gagne progressivement en ouverture et en intensité au contact de l'air.\n\nBouche\n\nAttaque fraîche et vive, avec un fruit bien présent. Tanins légèrement asséchants au départ, qui s'assouplissent progressivement. Ensemble accessible, bien équilibré et particulièrement bien travaillé.\n\nÉvolution\n\nOuverture progressive dans le verre. Le vin révèle davantage ses qualités avec le temps. Une dégustation qui demande de la patience et de l'attention.\n\nAccord gastronomique\n\nBel accompagnement de la dinde festive et de ses garnitures. La fraîcheur et le fruit répondent aux éléments fruités du plat, tandis que la structure tannique accompagne la richesse de la farce.",
+  "tags_ouverture": [
+    "Nebbiolo",
+    "Fruité",
+    "Maitrisé"
+  ]
 }
 ]
